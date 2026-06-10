@@ -1,0 +1,82 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dE:/FFT whole/cover
+T_opt
+!s110 1756137111
+V<h]XdazIR[?9SP==?XZfD0
+Z2 04 12 4 work tb_fft8_real fast 0
+=1-c018504deaf9-68ac8697-ec-5c6c
+Z3 !s124 OEM100
+o-quiet -auto_acc_if_foreign -work work
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1756137767
+V`;KVT`PzW]g]8@jHHaYBL3
+R2
+=1-c018504deaf9-68ac8926-32a-5580
+R3
+o-quiet -auto_acc_if_foreign -work work +acc
+R4
+n@_opt1
+R5
+vfft8_real_q
+Z6 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z7 !s110 1756137722
+!i10b 1
+!s100 bC<jB:7AOPiVh=9OAAf9b3
+I33CTEaEeHLIKWQO?_8YnV0
+S1
+Z8 dE:/FFT whole/latency
+w1755801143
+8E:/FFT whole/latency/rtl_module.sv
+FE:/FFT whole/latency/rtl_module.sv
+!i122 6
+L0 23 284
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z11 !s108 1756137722.000000
+!s107 E:/FFT whole/latency/rtl_module.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|E:/FFT whole/latency/rtl_module.sv|
+!i113 0
+Z12 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+vtb_fft8_real
+R6
+R7
+!i10b 1
+!s100 _YCIKiAj0BaoZKF?1[E1c1
+I7O@SnjGEZAejgI;O<DXnH3
+S1
+R8
+w1756137050
+8E:/FFT whole/latency/rtl_test.sv
+FE:/FFT whole/latency/rtl_test.sv
+!i122 7
+L0 3 84
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 E:/FFT whole/latency/rtl_test.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|E:/FFT whole/latency/rtl_test.sv|
+!i113 0
+R12
+R4

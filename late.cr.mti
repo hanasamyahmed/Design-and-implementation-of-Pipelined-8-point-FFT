@@ -1,0 +1,16 @@
+{E:/FFT whole/latency/rtl_module.sv} {2 {vlog -work work -vopt -sv -stats=none {E:/FFT whole/latency/rtl_module.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fft8_real_q
+** Warning: E:/FFT whole/latency/rtl_module.sv(38): (vlog-13314) Defaulting port 'x' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	fft8_real_q
+
+} {} {}} {E:/FFT whole/latency/rtl_test.sv} {1 {vlog -work work -vopt -sv -stats=none {E:/FFT whole/latency/rtl_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module tb_fft8_real
+
+Top level modules:
+	tb_fft8_real
+
+} {} {}}
